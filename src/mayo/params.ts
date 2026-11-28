@@ -1,5 +1,6 @@
 /**
- * MAYO parameter sets — round-3 submission, Table 2.1 (pqmayo.org).
+ * MAYO parameter sets — round-3 submission, Table 2.1 of the NIST submission package.
+ * https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/mayo_specification.pdf
  *
  * MAYO1 and MAYO2 are the round-3 submission's claimed NIST security level 1 sets and run unmodified in
  * this page. TOY is a deliberately tiny, non-secure set whose matrices fit on
@@ -31,7 +32,7 @@ export interface MayoParams {
   readonly f: Uint8Array;
   /** Human-readable name of f(z), e.g. "f80(z)". */
   readonly fName: string;
-  /** Round-2 submission's claimed/targeted NIST level, not established security; null for toy. */
+  /** Round-3 submission's claimed/targeted NIST level, not established security; null for toy. */
   readonly securityLevel: number | null;
   /** Public-key / signature sizes quoted in Table 2.1, for cross-checking. */
   readonly quoted?: { pk: number; sig: number };

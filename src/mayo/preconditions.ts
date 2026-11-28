@@ -70,7 +70,7 @@ export function checkPreconditions(p: MayoParams, seed: Uint8Array): Preconditio
 
   out.push({
     id: 'erank',
-    claim: 'Non-trivial combinations of the E matrices have full rank m',
+    claim: 'Three fixed E-matrix combinations have full rank m',
     matters:
       'The property the spec footnote demands. A rank-deficient combination would let the k whipped copies collapse into fewer than m independent equations.',
     ...timed(() => {

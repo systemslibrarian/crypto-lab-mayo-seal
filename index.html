@@ -597,11 +597,10 @@
           the levels above are submission claims. Round-3 revisions do not establish security here.
         </p>
         <p class="lede" id="mayo-schur-update">
-          <strong>Research update — 16 November 2026.</strong>
-          <a href="https://eprint.iacr.org/2026/2444">Li and Tao, ePrint 2026/2444</a>
-          (revised 16 November 2026) report lower attack-cost estimates for selected additional
-          Round-3 MAYO parameter sets. This preprint relies on conjectural Hilbert-series and
-          structured-rank predictions; it does not demonstrate production-key recovery.
+          <strong>Research update.</strong> In their
+          <a href="https://opencryptology.org/2026/2444/versions/20261118T032820Z.pdf">November 18 archived revision of ePrint 2026/2444</a>,
+          Li and Tao analyze QR-UOV and selected additional MAYO parameter sets.
+          Their cost estimates depend on conjectural Hilbert-series and rank predictions.
           Those estimates do not establish the security of the Round-3 sets run here.
           This demo does not execute the new attack.
         </p>
@@ -637,10 +636,10 @@
 
         <h3>The preconditions, checked in your browser</h3>
         <p class="lede">
-          MAYO only works if several structural facts hold: f(z) irreducible, f not dividing det Z, every non-trivial
-          combination of the E matrices at full rank, the public map vanishing on the oil space and the whipped map on
-          Oᵏ, and the sizes matching Table 2.1. The test suite asserts all of them in CI — but a page that merely
-          claims them is asking to be trusted, so here they are recomputed on demand.
+          The browser checks the field polynomial, the public and whipped maps, the
+          parameter sizes, and the E matrices. For the rank check it evaluates three
+          deterministic combinations. The general reason for full rank is that
+          multiplication by a nonzero field element is invertible.
         </p>
 
         <div class="controls">

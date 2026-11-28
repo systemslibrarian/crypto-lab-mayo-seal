@@ -23,10 +23,10 @@ describe('the emulsifier polynomials f(z)', () => {
 });
 
 describe('E-matrices', () => {
-  it.each([TOY, MAYO2])('$name: every non-trivial combination of E^ℓ has rank m', (p) => {
+  it.each([TOY, MAYO2])('$name: deterministic E-matrix spot checks have full rank', (p) => {
     // This is the property the spec footnote demands. The E^ℓ are multiplication
     // by zˡ in a field, so any nonzero F16-combination is an invertible field
-    // element; we spot-check that claim on random combinations.
+    // element. The coefficient formula below gives six deterministic spot checks.
     const count = (p.k * (p.k + 1)) / 2;
     const powers = Array.from({ length: count }, (_, l) => emulsifierMatrix(p.f, l));
     for (let trial = 0; trial < 6; trial++) {
