@@ -1,0 +1,60 @@
+{
+  "checkedUtc": "2026-12-21T11:15:54.448047+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": "CL11472",
+      "catalogRowAtCheck": 35038,
+      "doi": "10.6028/NIST.FIPS.202",
+      "crossrefDoi": "10.6028/nist.fips.202",
+      "title": "SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions",
+      "crossrefTitle": [
+        "SHA-3 standard :"
+      ],
+      "crossrefSubtitle": [
+        "permutation-based hash and extendable-output functions"
+      ],
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "crossrefAuthors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "year": 2015,
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "crossrefPages": null,
+      "officialSource": "https://csrc.nist.gov/pubs/fips/202/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.202",
+      "note": null
+    },
+    {
+      "catalogId": "CL11485",
+      "catalogRowAtCheck": 35051,
+      "doi": "10.6028/NIST.FIPS.197-upd1",
+      "crossrefDoi": "10.6028/nist.fips.197-upd1",
+      "title": "Advanced Encryption Standard (AES)",
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "year": "2023",
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "crossrefPages": null,
+      "officialSource": "https://csrc.nist.gov/pubs/fips/197/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.197-upd1",
+      "note": "Catalog year is 2001; the DOI and official source identify the 2023 update. The catalog was not edited."
+    }
+  ],
+  "otherReferences": [
+    {
+      "label": "MAYO submission specification",
+      "citation": "Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. MAYO specification. Round 3 Version, NIST submission document.",
+      "doi": null,
+      "catalogId": null,
+      "checkedUtc": "2026-12-21",
+      "officialSource": "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/mayo_specification.pdf",
+      "linkLabel": "NIST-hosted specification",
+      "noDoiReason": "No DOI is printed on the consulted Round 3 Version title page; this entry links that exact submission document rather than assigning it an earlier paper’s DOI.",
+      "note": "The edition already named by this lab. The displayed submitter order follows the document title page."
+    }
+  ]
+}

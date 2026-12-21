@@ -1,0 +1,29 @@
+[
+  {
+    "label": "MAYO submission specification",
+    "citation": "Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. MAYO specification. Round 3 Version, NIST submission document.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "officialSource": "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/mayo_specification.pdf",
+    "linkLabel": "NIST-hosted specification",
+    "noDoiReason": "No DOI is printed on the consulted Round 3 Version title page; this entry links that exact submission document rather than assigning it an earlier paper’s DOI.",
+    "note": "The edition already named by this lab. The displayed submitter order follows the document title page."
+  },
+  {
+    "label": "SHAKE functions",
+    "citation": "National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015.",
+    "doi": "10.6028/NIST.FIPS.202",
+    "catalogId": "CL11472",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for SHAKE256 in the documented implementation."
+  },
+  {
+    "label": "AES block cipher",
+    "citation": "National Institute of Standards and Technology (US). Advanced Encryption Standard (AES). FIPS 197, updated 2023.",
+    "doi": "10.6028/NIST.FIPS.197-upd1",
+    "catalogId": "CL11485",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for the AES primitive used by the implementation and its known-answer harness; the mode and signature construction are specified separately."
+  }
+]
