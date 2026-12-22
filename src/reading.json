@@ -25,5 +25,21 @@
     "catalogId": "CL11485",
     "checkedUtc": "2026-12-21",
     "note": "Reference for the AES primitive used by the implementation and its known-answer harness; the mode and signature construction are specified separately."
+  },
+  {
+    "label": "Original MAYO construction",
+    "citation": "Ward Beullens. MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps. SAC 2021, LNCS 13203, pp. 355–376, 2022.",
+    "doi": "10.1007/978-3-030-99277-4_17",
+    "catalogId": "EP2021-1144",
+    "checkedUtc": "2026-12-22",
+    "note": "The original MAYO construction explains the Oil-and-Vinegar-map design lineage. It predates the current submission specification; use the retained official specification for the implemented parameter sets and formats."
+  },
+  {
+    "label": "MAYO implementation techniques",
+    "citation": "Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024(2), pp. 252–275, 2024.",
+    "doi": "10.46586/tches.v2024.i2.252-275",
+    "catalogId": "CL1143",
+    "checkedUtc": "2026-12-22",
+    "note": "A primary implementation study of MAYO on AVX2 and Cortex-M4, useful for understanding how representation and platform affect signing costs. Its 2024 implementation/parameter baseline is separate from the later specification used by this browser build."
   }
 ]

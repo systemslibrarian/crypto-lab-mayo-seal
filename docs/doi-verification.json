@@ -1,5 +1,5 @@
 {
-  "checkedUtc": "2026-12-21T11:15:54.448047+00:00",
+  "checkedUtc": "2026-12-22T03:12:13.260990+00:00",
   "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
   "records": [
     {
@@ -42,6 +42,47 @@
       "officialSource": "https://csrc.nist.gov/pubs/fips/197/final",
       "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.197-upd1",
       "note": "Catalog year is 2001; the DOI and official source identify the 2023 update. The catalog was not edited."
+    },
+    {
+      "doi": "10.1007/978-3-030-99277-4_17",
+      "crossrefDoi": "10.1007/978-3-030-99277-4_17",
+      "title": "MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps",
+      "authors": [
+        "Ward Beullens"
+      ],
+      "editors": [],
+      "year": 2022,
+      "publisher": "Springer International Publishing",
+      "citation": "Ward Beullens. MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps. SAC 2021, LNCS 13203, pp. 355–376, 2022.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-030-99277-4_17",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-030-99277-4_17",
+      "catalogId": "EP2021-1144",
+      "checkedUtc": "2026-12-22T03:12:13.260003+00:00",
+      "editionNote": "SAC 2021 proceedings published in 2022; catalog year 2021 follows the event/report. This original construction paper is separate from the later MAYO submission specification and does not supply its current parameter/format baseline.",
+      "catalogRowAtCheck": 23345,
+      "catalogIdentityStatus": "Exact title and DOI match the catalog's original MAYO work. Catalog year 2021 is the SAC event/report year; reading cites the conference chapter published in 2022. Distinct from the later implementation specification. No PDF equivalence claim."
+    },
+    {
+      "doi": "10.46586/tches.v2024.i2.252-275",
+      "crossrefDoi": "10.46586/tches.v2024.i2.252-275",
+      "title": "Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4",
+      "authors": [
+        "Ward Beullens",
+        "Fabio Campos",
+        "Sofía Celi",
+        "Basil Hess",
+        "Matthias J. Kannwischer"
+      ],
+      "editors": [],
+      "year": 2024,
+      "publisher": "Universitatsbibliothek der Ruhr-Universitat Bochum",
+      "citation": "Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024(2), pp. 252–275, 2024.",
+      "officialSource": "https://doi.org/10.46586/tches.v2024.i2.252-275",
+      "crossrefSource": "https://api.crossref.org/works/10.46586/tches.v2024.i2.252-275",
+      "catalogId": "CL1143",
+      "checkedUtc": "2026-12-22T03:12:13.260949+00:00",
+      "catalogRowAtCheck": 1330,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Implementation-paper edition only; not identified with the later submission specification."
     }
   ],
   "otherReferences": [
@@ -56,5 +97,44 @@
       "noDoiReason": "No DOI is printed on the consulted Round 3 Version title page; this entry links that exact submission document rather than assigning it an earlier paper’s DOI.",
       "note": "The edition already named by this lab. The displayed submitter order follows the document title page."
     }
-  ]
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T03:12:13.260985+00:00",
+    "method": "Direct fit to the existing construction and secure implementation, preferring original publications and normative standards; venue and catalog review status considered. Bibliographic selection does not confer scientific review credit.",
+    "records": [
+      {
+        "doi": "10.6028/NIST.FIPS.202",
+        "catalogId": "CL11472",
+        "catalogRowAtCheck": 35038,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Work/edition identity only; no PDF byte-equivalence claim.",
+        "selectionReason": "Reference for SHAKE256 in the documented implementation."
+      },
+      {
+        "doi": "10.6028/NIST.FIPS.197-upd1",
+        "catalogId": "CL11485",
+        "catalogRowAtCheck": 35051,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Work/edition identity only; no PDF byte-equivalence claim.",
+        "selectionReason": "Reference for the AES primitive used by the implementation and its known-answer harness; the mode and signature construction are specified separately."
+      },
+      {
+        "doi": "10.1007/978-3-030-99277-4_17",
+        "catalogId": "EP2021-1144",
+        "catalogRowAtCheck": 23345,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact title and DOI match the catalog's original MAYO work. Catalog year 2021 is the SAC event/report year; reading cites the conference chapter published in 2022. Distinct from the later implementation specification. No PDF equivalence claim.",
+        "selectionReason": "The original MAYO construction explains the Oil-and-Vinegar-map design lineage. It predates the current submission specification; use the retained official specification for the implemented parameter sets and formats."
+      },
+      {
+        "doi": "10.46586/tches.v2024.i2.252-275",
+        "catalogId": "CL1143",
+        "catalogRowAtCheck": 1330,
+        "catalogReviewStatusAtCheck": "Read",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Implementation-paper edition only; not identified with the later submission specification.",
+        "selectionReason": "A primary implementation study of MAYO on AVX2 and Cortex-M4, useful for understanding how representation and platform affect signing costs. Its 2024 implementation/parameter baseline is separate from the later specification used by this browser build."
+      }
+    ]
+  },
+  "enrichmentScope": "Minimum-four relevant Master Catalog work selections for signature constructions and their implementation components. Original construction papers, implementation research and normative standards preferred. Historical construction and optimization readings are distinct from the current implementation specifications; no cryptanalytic curation or new scientific acceptance credit."
 }
