@@ -154,7 +154,9 @@
     else dedupeBanner();
   })();
 </script>
-    <main id="app" class="shell">
+    <!-- One content column: <main>, then Further reading, Related demos and the verse share its edges. -->
+    <div class="page-column">
+    <main id="app">
       <header class="cl-hero">
         <div class="cl-hero-main">
           <h1 class="cl-hero-title">MAYO Seal</h1>
@@ -177,6 +179,18 @@
           </p>
         </aside>
       </header>
+
+      <nav class="exhibit-strip" aria-label="Exhibits">
+        <ol role="list">
+          <li><a class="exhibit-strip-item" href="#keygen"><span class="exhibit-strip-num" aria-hidden="true">01</span> Keygen and key size</a></li>
+          <li><a class="exhibit-strip-item" href="#whip"><span class="exhibit-strip-num" aria-hidden="true">02</span> The whip, stepped</a></li>
+          <li><a class="exhibit-strip-item" href="#verify"><span class="exhibit-strip-num" aria-hidden="true">03</span> Verify and tamper</a></li>
+          <li><a class="exhibit-strip-item" href="#forge"><span class="exhibit-strip-num" aria-hidden="true">04</span> Try to forge one</a></li>
+          <li><a class="exhibit-strip-item" href="#ledger"><span class="exhibit-strip-num" aria-hidden="true">05</span> UOV versus MAYO</a></li>
+          <li><a class="exhibit-strip-item" href="#real"><span class="exhibit-strip-num" aria-hidden="true">06</span> Proof lab</a></li>
+          <li><a class="exhibit-strip-item" href="#recap"><span class="exhibit-strip-num" aria-hidden="true">07</span> Recap</a></li>
+        </ol>
+      </nav>
 
       <section class="section" id="intro" aria-labelledby="intro-h">
         <p class="kicker">Start here</p>
@@ -275,19 +289,6 @@
             </dd>
           </dl>
         </details>
-
-        <nav class="jumpnav" aria-label="Jump to an exhibit">
-          <span class="jumpnav__label">Exhibits</span>
-          <ol>
-            <li><a href="#keygen">1 · Keygen and key size</a></li>
-            <li><a href="#whip">2 · The whip, stepped</a></li>
-            <li><a href="#verify">3 · Verify and tamper</a></li>
-            <li><a href="#forge">4 · Try to forge one</a></li>
-            <li><a href="#ledger">5 · UOV versus MAYO</a></li>
-            <li><a href="#real">6 · Proof lab</a></li>
-            <li><a href="#recap">Recap</a></li>
-          </ol>
-        </nav>
 
         <p class="note">
           Not production crypto — a teaching demo. Real MAYO1/MAYO2/MAYO3/MAYO5 parameters are implemented and
@@ -763,21 +764,8 @@
           </div>
         </div>
       </section>
-
-
-
-<footer class="scripture-footer">
-        <p>
-          Related demos:
-          <a href="https://systemslibrarian.github.io/crypto-lab-multivariate/">crypto-lab-multivariate</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-dilithium-seal/">crypto-lab-dilithium-seal</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-falcon-seal/">crypto-lab-falcon-seal</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-sphincs-ledger/">crypto-lab-sphincs-ledger</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-pq-families/">crypto-lab-pq-families</a>
-        </p>
-        <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
-      </footer>
     </main>
+
 <!-- BEGIN GENERATED FURTHER READING -->
 
 <section id="further-reading" aria-labelledby="further-reading-title">
@@ -796,6 +784,7 @@
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+
 <!-- BEGIN GENERATED RELATED DEMOS -->
 
 <nav class="related-demos" aria-labelledby="related-demos-title">
@@ -810,6 +799,11 @@
   </nav>
 
 <!-- END GENERATED RELATED DEMOS -->
+
+    <footer class="scripture-footer">
+      <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
+    </footer>
+    </div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

@@ -404,7 +404,8 @@ export async function auditNonText(page: Page, within = 'body *'): Promise<NonTe
       // identify themselves by their text and are not 1.4.11 cases — and
       // anything that slips through still has to pass the "is it trying to draw
       // itself as a control?" test below. Nothing inside `#app` matches it on
-      // this page today; the jump navigation is a list of prose links.
+      // this page today; the exhibit strip's cells are plain links
+      // (`a.exhibit-strip-item`), whose 3:1 cell lines are set in style.css.
       'a[role=button]',
       'a[class*=btn]',
       'a[class*=button]',
@@ -417,9 +418,12 @@ export async function auditNonText(page: Page, within = 'body *'): Promise<NonTe
     // because the bar is always dark and the page theme cannot move it. That is
     // a real 1.4.11 shortfall and it is reported upward as a fleet-wide
     // observation rather than patched in one repo; writing the exclusion down
-    // here makes it a decision instead of an oversight. Everything the lab
-    // itself renders lives under `#app`, which on this page is the `<main
-    // class="shell">`, and is judged.
+    // here makes it a decision instead of an oversight. Every exhibit and
+    // control the lab renders lives under `#app`, which on this page is the
+    // `<main>` inside `.page-column`, and is judged. The generated Further
+    // reading and Related demos blocks and the verse follow `<main>`; they hold
+    // no controls, only links named by their text, and auditContrast still
+    // measures their text.
     const appRoot = document.getElementById('app') ?? document.body;
     for (const el of Array.from(appRoot.querySelectorAll(CONTROL))) {
       if (!(el as HTMLElement).checkVisibility?.()) continue;

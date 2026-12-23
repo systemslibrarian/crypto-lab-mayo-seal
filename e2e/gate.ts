@@ -163,7 +163,7 @@ export function watchPageErrors(page: Page): string[] {
  * nesting is caught as well as a change to the script. `index.html`'s
  * `dedupeBanner()` would demote a second banner to `role="group"`, but it never
  * fires here: this lab's `<header class="cl-hero">` sits inside
- * `<main id="app" class="shell">`, which scopes it out of the banner role on
+ * `<main id="app">`, which scopes it out of the banner role on
  * its own, and `dedupeBanner` returns early for exactly that case
  * (`el.closest('main, article, aside, nav, section')`). The single banner is
  * therefore a property of the markup, and this asserts it as one.
@@ -235,7 +235,8 @@ export async function boot(page: Page, theme: 'dark' | 'light'): Promise<void> {
   // Ten sections, each mounted by a module that throws on a missing id.
   await expect(page.locator('main#app')).toBeVisible();
   await expect(page.locator('#app section.section')).toHaveCount(10);
-  await expect(page.locator('.jumpnav a')).toHaveCount(7);
+  // The exhibit strip (the shared layout's jump menu): Exhibits 1-6 and the Recap.
+  await expect(page.locator('.exhibit-strip a.exhibit-strip-item')).toHaveCount(7);
 
   // ── Guided mode, which is what ships ─────────────────────────────────────
   await expect(page.locator('#lsn-mode')).toHaveAttribute('aria-pressed', 'false');
