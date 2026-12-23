@@ -32,7 +32,7 @@
     "doi": "10.1007/978-3-031-41326-1_6",
     "catalogId": "CM833",
     "checkedUtc": "2026-12-23",
-    "note": "Applies the rectangular MinRank attack, first proposed against Rainbow, to MAYO and QR-UOV; it is the attack the README's What Can Go Wrong list says shaped MAYO's parameter choice, and unlike the random guesses of Exhibit 4 it works from the structure of the public key."
+    "note": "Applies the rectangular MinRank attack, first proposed against Rainbow, to MAYO and QR-UOV; it is the attack the README's What Can Go Wrong list says shaped MAYO's round-2 parameter choice, and unlike the random guesses of Exhibit 4 it works from the structure of the public key."
   },
   {
     "label": "Fault attack recovering MAYO keys",
