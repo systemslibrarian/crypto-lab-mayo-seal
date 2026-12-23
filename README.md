@@ -103,14 +103,6 @@ npm run build          # tsc --noEmit && vite build
 npm run test:a11y      # accessibility + browser claims against the built site
 ```
 
-## Related Demos
-
-- [crypto-lab-multivariate](https://systemslibrarian.github.io/crypto-lab-multivariate/) — the Oil-and-Vinegar trapdoor itself, and the Rainbow / Beullens break
-- [crypto-lab-dilithium-seal](https://systemslibrarian.github.io/crypto-lab-dilithium-seal/) — ML-DSA, the standardised lattice signature
-- [crypto-lab-falcon-seal](https://systemslibrarian.github.io/crypto-lab-falcon-seal/) — FN-DSA / Falcon, the compact lattice signature
-- [crypto-lab-sphincs-ledger](https://systemslibrarian.github.io/crypto-lab-sphincs-ledger/) — SLH-DSA, the hash-based alternative
-- [crypto-lab-pq-families](https://systemslibrarian.github.io/crypto-lab-pq-families/) — how the post-quantum families compare
-
 ## Build & Verify
 
 The unit suite (Vitest, colocated as `src/**/*.test.ts`) includes **6 reference known-answer tests** taken from the round-3 submission's reference `KAT/PQCsignKAT_*.rsp` files — two vectors each for MAYO1 and MAYO2, one each for MAYO3 and MAYO5. Each KAT seeds the NIST AES-256-CTR-DRBG from the vector's `seed`, derives `seedsk` and the signing randomizer `R` from it in the harness's order, and asserts that our secret key, public key and `signature ‖ message` match the reference hex **byte for byte**, then that our verifier accepts.
@@ -150,12 +142,29 @@ Measured in-page and reported by Exhibit 5. On a recent laptop, MAYO1 keygen is 
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **MAYO submission specification.** Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. MAYO specification. Round 3 Version, NIST submission document. [NIST-hosted specification](https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/mayo_specification.pdf). The edition already named by this lab. The displayed submitter order follows the document title page.
+- **Original MAYO construction.** Ward Beullens. MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps. SAC 2021, LNCS 13203, pp. 355–376, 2022. [doi:10.1007/978-3-030-99277-4_17](https://doi.org/10.1007/978-3-030-99277-4_17). The original MAYO construction explains the Oil-and-Vinegar-map design lineage. It predates the current submission specification; use the retained official specification for the implemented parameter sets and formats.
+- **Rainbow break.** Ward Beullens. Breaking Rainbow Takes a Weekend on a Laptop. Advances in Cryptology – CRYPTO 2022, pp. 464–479, 2022. [doi:10.1007/978-3-031-15979-4_16](https://doi.org/10.1007/978-3-031-15979-4_16). Breaks Rainbow, a layered Oil-and-Vinegar signature scheme, in about a weekend on a laptop; this is the Rainbow break that the page's scope card and the README's What Can Go Wrong list point to.
+- **Rectangular MinRank attack on MAYO.** Hiroki Furue, Yasuhiko Ikematsu. A New Security Analysis Against MAYO and QR-UOV Using Rectangular MinRank Attack. Advances in Information and Computer Security, pp. 101–116, 2023. [doi:10.1007/978-3-031-41326-1_6](https://doi.org/10.1007/978-3-031-41326-1_6). Applies the rectangular MinRank attack, first proposed against Rainbow, to MAYO and QR-UOV; it is the attack the README's What Can Go Wrong list says shaped MAYO's parameter choice, and unlike the random guesses of Exhibit 4 it works from the structure of the public key.
+- **Fault attack recovering MAYO keys.** Sönke Jendral, Elena Dubrova. MAYO Key Recovery by Fixing Vinegar Seeds. IACR Communications in Cryptology 1(4), 2025. [doi:10.62056/ab0ljbkrz](https://doi.org/10.62056/ab0ljbkrz). Glitches the computation of the vinegar seed in the official MAYO implementation on an ARM Cortex-M4 and recovers the secret key from the faulty signatures; it is the kind of fault attack the scope card leaves out, aimed at the vinegar values that Exhibit 2 fixes before solving for the oil.
+- **MAYO implementation techniques.** Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024(2), pp. 252–275, 2024. [doi:10.46586/tches.v2024.i2.252-275](https://doi.org/10.46586/tches.v2024.i2.252-275). A primary implementation study of MAYO on AVX2 and Cortex-M4, useful for understanding how representation and platform affect signing costs. Its 2024 implementation/parameter baseline is separate from the later specification used by this browser build.
 - **SHAKE functions.** National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015. [doi:10.6028/NIST.FIPS.202](https://doi.org/10.6028/NIST.FIPS.202). Reference for SHAKE256 in the documented implementation.
 - **AES block cipher.** National Institute of Standards and Technology (US). Advanced Encryption Standard (AES). FIPS 197, updated 2023. [doi:10.6028/NIST.FIPS.197-upd1](https://doi.org/10.6028/NIST.FIPS.197-upd1). Reference for the AES primitive used by the implementation and its known-answer harness; the mode and signature construction are specified separately.
-- **Original MAYO construction.** Ward Beullens. MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps. SAC 2021, LNCS 13203, pp. 355–376, 2022. [doi:10.1007/978-3-030-99277-4_17](https://doi.org/10.1007/978-3-030-99277-4_17). The original MAYO construction explains the Oil-and-Vinegar-map design lineage. It predates the current submission specification; use the retained official specification for the implemented parameter sets and formats.
-- **MAYO implementation techniques.** Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024(2), pp. 252–275, 2024. [doi:10.46586/tches.v2024.i2.252-275](https://doi.org/10.46586/tches.v2024.i2.252-275). A primary implementation study of MAYO on AVX2 and Cortex-M4, useful for understanding how representation and platform affect signing costs. Its 2024 implementation/parameter baseline is separate from the later specification used by this browser build.
 
 <!-- END GENERATED FURTHER READING -->
 
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Multivariate UOV](https://systemslibrarian.github.io/crypto-lab-multivariate/)
+- [Dilithium Seal](https://systemslibrarian.github.io/crypto-lab-dilithium-seal/)
+- [Falcon Seal](https://systemslibrarian.github.io/crypto-lab-falcon-seal/)
+- [SPHINCS+ Ledger](https://systemslibrarian.github.io/crypto-lab-sphincs-ledger/)
+- [PQ Families](https://systemslibrarian.github.io/crypto-lab-pq-families/)
+
+<!-- END GENERATED RELATED DEMOS -->
+
+The page and these two lists share `src/reading.json` and `src/related.json`. Run `npm run reading:write` in the application directory after editing either; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

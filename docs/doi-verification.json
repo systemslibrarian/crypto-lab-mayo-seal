@@ -83,6 +83,58 @@
       "checkedUtc": "2026-12-22T03:12:13.260949+00:00",
       "catalogRowAtCheck": 1330,
       "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Implementation-paper edition only; not identified with the later submission specification."
+    },
+    {
+      "doi": "10.1007/978-3-031-15979-4_16",
+      "title": "Breaking Rainbow Takes a Weekend on a Laptop",
+      "authors": [
+        "Ward Beullens"
+      ],
+      "year": 2022,
+      "venue": "Advances in Cryptology – CRYPTO 2022",
+      "publisher": "Springer Science+Business Media (Lecture Notes in Computer Science)",
+      "pages": "464–479",
+      "citation": "Ward Beullens. Breaking Rainbow Takes a Weekend on a Laptop. Advances in Cryptology – CRYPTO 2022, pp. 464–479, 2022.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-031-15979-4_16",
+      "catalogId": "EP2022-0214",
+      "checkedUtc": "2026-12-23",
+      "role": "attack",
+      "catalogIdentityStatus": "Title, year (2022), first author and DOI match the Master Catalog row and the OpenAlex record. OpenAlex holds no abstract for this chapter; the note stays with what the title states."
+    },
+    {
+      "doi": "10.1007/978-3-031-41326-1_6",
+      "title": "A New Security Analysis Against MAYO and QR-UOV Using Rectangular MinRank Attack",
+      "authors": [
+        "Hiroki Furue",
+        "Yasuhiko Ikematsu"
+      ],
+      "year": 2023,
+      "venue": "Advances in Information and Computer Security",
+      "publisher": "Springer Science+Business Media (Lecture Notes in Computer Science)",
+      "pages": "101–116",
+      "citation": "Hiroki Furue, Yasuhiko Ikematsu. A New Security Analysis Against MAYO and QR-UOV Using Rectangular MinRank Attack. Advances in Information and Computer Security, pp. 101–116, 2023.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-031-41326-1_6",
+      "catalogId": "CM833",
+      "checkedUtc": "2026-12-23",
+      "role": "attack",
+      "catalogIdentityStatus": "Title, year (2023), first author and DOI match the Master Catalog row and the OpenAlex record. OpenAlex holds no abstract for this chapter; the note's statement that the rectangular MinRank attack was first proposed against Rainbow follows the abstract of the authors' extended journal version (doi:10.1587/transfun.2024cip0003), which is not cited here."
+    },
+    {
+      "doi": "10.62056/ab0ljbkrz",
+      "title": "MAYO Key Recovery by Fixing Vinegar Seeds",
+      "authors": [
+        "Sönke Jendral",
+        "Elena Dubrova"
+      ],
+      "year": 2025,
+      "venue": "IACR Communications in Cryptology 1(4)",
+      "publisher": "International Association for Cryptologic Research",
+      "citation": "Sönke Jendral, Elena Dubrova. MAYO Key Recovery by Fixing Vinegar Seeds. IACR Communications in Cryptology 1(4), 2025.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.62056/ab0ljbkrz",
+      "catalogId": "CL7840",
+      "checkedUtc": "2026-12-23",
+      "role": "implementation-attack",
+      "catalogIdentityStatus": "Title, first author and DOI match the Master Catalog row and the OpenAlex record, whose abstract supports the note (voltage glitching of the vinegar-seed computation in the official MAYO implementation on an ARM Cortex-M4, key recovery from faulty signatures). The catalog year is 2024; OpenAlex dates the published issue 2025-01-13, and the citation follows the published issue. The catalog was not edited."
     }
   ],
   "otherReferences": [

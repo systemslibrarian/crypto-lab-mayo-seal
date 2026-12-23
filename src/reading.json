@@ -11,6 +11,46 @@
     "note": "The edition already named by this lab. The displayed submitter order follows the document title page."
   },
   {
+    "label": "Original MAYO construction",
+    "citation": "Ward Beullens. MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps. SAC 2021, LNCS 13203, pp. 355–376, 2022.",
+    "doi": "10.1007/978-3-030-99277-4_17",
+    "catalogId": "EP2021-1144",
+    "checkedUtc": "2026-12-22",
+    "note": "The original MAYO construction explains the Oil-and-Vinegar-map design lineage. It predates the current submission specification; use the retained official specification for the implemented parameter sets and formats."
+  },
+  {
+    "label": "Rainbow break",
+    "citation": "Ward Beullens. Breaking Rainbow Takes a Weekend on a Laptop. Advances in Cryptology – CRYPTO 2022, pp. 464–479, 2022.",
+    "doi": "10.1007/978-3-031-15979-4_16",
+    "catalogId": "EP2022-0214",
+    "checkedUtc": "2026-12-23",
+    "note": "Breaks Rainbow, a layered Oil-and-Vinegar signature scheme, in about a weekend on a laptop; this is the Rainbow break that the page's scope card and the README's What Can Go Wrong list point to."
+  },
+  {
+    "label": "Rectangular MinRank attack on MAYO",
+    "citation": "Hiroki Furue, Yasuhiko Ikematsu. A New Security Analysis Against MAYO and QR-UOV Using Rectangular MinRank Attack. Advances in Information and Computer Security, pp. 101–116, 2023.",
+    "doi": "10.1007/978-3-031-41326-1_6",
+    "catalogId": "CM833",
+    "checkedUtc": "2026-12-23",
+    "note": "Applies the rectangular MinRank attack, first proposed against Rainbow, to MAYO and QR-UOV; it is the attack the README's What Can Go Wrong list says shaped MAYO's parameter choice, and unlike the random guesses of Exhibit 4 it works from the structure of the public key."
+  },
+  {
+    "label": "Fault attack recovering MAYO keys",
+    "citation": "Sönke Jendral, Elena Dubrova. MAYO Key Recovery by Fixing Vinegar Seeds. IACR Communications in Cryptology 1(4), 2025.",
+    "doi": "10.62056/ab0ljbkrz",
+    "catalogId": "CL7840",
+    "checkedUtc": "2026-12-23",
+    "note": "Glitches the computation of the vinegar seed in the official MAYO implementation on an ARM Cortex-M4 and recovers the secret key from the faulty signatures; it is the kind of fault attack the scope card leaves out, aimed at the vinegar values that Exhibit 2 fixes before solving for the oil."
+  },
+  {
+    "label": "MAYO implementation techniques",
+    "citation": "Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024(2), pp. 252–275, 2024.",
+    "doi": "10.46586/tches.v2024.i2.252-275",
+    "catalogId": "CL1143",
+    "checkedUtc": "2026-12-22",
+    "note": "A primary implementation study of MAYO on AVX2 and Cortex-M4, useful for understanding how representation and platform affect signing costs. Its 2024 implementation/parameter baseline is separate from the later specification used by this browser build."
+  },
+  {
     "label": "SHAKE functions",
     "citation": "National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015.",
     "doi": "10.6028/NIST.FIPS.202",
@@ -25,21 +65,5 @@
     "catalogId": "CL11485",
     "checkedUtc": "2026-12-21",
     "note": "Reference for the AES primitive used by the implementation and its known-answer harness; the mode and signature construction are specified separately."
-  },
-  {
-    "label": "Original MAYO construction",
-    "citation": "Ward Beullens. MAYO: Practical Post-quantum Signatures from Oil-and-Vinegar Maps. SAC 2021, LNCS 13203, pp. 355–376, 2022.",
-    "doi": "10.1007/978-3-030-99277-4_17",
-    "catalogId": "EP2021-1144",
-    "checkedUtc": "2026-12-22",
-    "note": "The original MAYO construction explains the Oil-and-Vinegar-map design lineage. It predates the current submission specification; use the retained official specification for the implemented parameter sets and formats."
-  },
-  {
-    "label": "MAYO implementation techniques",
-    "citation": "Ward Beullens, Fabio Campos, Sofía Celi, Basil Hess, Matthias J. Kannwischer. Nibbling MAYO: Optimized Implementations for AVX2 and Cortex-M4. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024(2), pp. 252–275, 2024.",
-    "doi": "10.46586/tches.v2024.i2.252-275",
-    "catalogId": "CL1143",
-    "checkedUtc": "2026-12-22",
-    "note": "A primary implementation study of MAYO on AVX2 and Cortex-M4, useful for understanding how representation and platform affect signing costs. Its 2024 implementation/parameter baseline is separate from the later specification used by this browser build."
   }
 ]

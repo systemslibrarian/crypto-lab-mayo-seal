@@ -1,0 +1,7 @@
+[
+  { "id": "multivariate", "title": "Multivariate UOV" },
+  { "id": "dilithium-seal", "title": "Dilithium Seal" },
+  { "id": "falcon-seal", "title": "Falcon Seal" },
+  { "id": "sphincs-ledger", "title": "SPHINCS+ Ledger" },
+  { "id": "pq-families", "title": "PQ Families" }
+]
